@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Диагностика Табличное умножение",
+  "description": "Диагностика устного счёта по внетабличному умножению с таймером в 2:00 мин.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
